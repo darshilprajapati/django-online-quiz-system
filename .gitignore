@@ -1,0 +1,68 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ========================
+# Django
+# ========================
+*.log
+*.pot
+db.sqlite3
+local_settings.py
+
+# User uploaded files
+media/
+
+# Collected static files (production)
+staticfiles/
+
+# ========================
+# Environment variables (VERY IMPORTANT)
+# ========================
+.env
+.env.*
+
+# ========================
+# Virtual environments
+# ========================
+env/
+venv/
+ENV/
+.venv/
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+
+# ========================
+# OS files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Build / Packages
+# ========================
+*.egg-info/
+*.egg
+dist/
+build/
+
+# ========================
+# Coverage
+# ========================
+htmlcov/
+.coverage
+.coverage.*
+
+# ========================
+# PyInstaller
+# ========================
+*.manifest
+*.spec
+static/profile_pic/
