@@ -33,6 +33,8 @@ A web-based quiz platform built using Django where students can take quizzes and
 
 ---
 
+Developed By Darshil Prajapati
+
 ## ⚙️ Installation & Setup
 
 ### 1. Clone the repository
@@ -40,5 +42,3 @@ A web-based quiz platform built using Django where students can take quizzes and
 ```bash
 git clone https://github.com/darshilprajapati/django-online-quiz-system.git
 cd django-online-quiz-system
-
-Developed By Darshil Prajapati
